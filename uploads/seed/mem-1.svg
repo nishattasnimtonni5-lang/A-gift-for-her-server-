@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE2EC"/>
+      <stop offset="100%" stop-color="#E9D8FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)" rx="24"/>
+  <circle cx="140" cy="120" r="95" fill="#F472B6" opacity="0.25"/>
+  <circle cx="670" cy="470" r="120" fill="#F472B6" opacity="0.22"/>
+  <circle cx="400" cy="270" r="115" fill="#ffffff" opacity="0.55"/>
+  <text x="400" y="295" font-size="92" text-anchor="middle" dominant-baseline="middle">🌸</text>
+  <text x="400" y="450" font-family="Georgia, serif" font-size="30" fill="#4A354D" text-anchor="middle" font-weight="600">Golden Hour Giggles</text>
+</svg>
